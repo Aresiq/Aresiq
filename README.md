@@ -61,7 +61,7 @@ Construyo experiencias únicas en Minecraft: configuración, desarrollo y optimi
 
 ¿Tienes una idea, un servidor que mejorar o una vacante en la que pueda encajar?
 
-- 🌐 Web: [aresiq.qzz.io](https://aresiq.lat)
+- 🌐 Web: [aresiq.lat](https://aresiq.lat)
 - 💬 GitHub: [@Aresiq](https://github.com/Aresiq)
 - 🌐 Discord: [discord.aresiq.lat](https://discord.aresiq.lat)
 
