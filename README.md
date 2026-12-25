@@ -7,7 +7,7 @@
 Construyo experiencias únicas en Minecraft: configuración, desarrollo y optimización de servidores.
 
 [![Visitas al perfil](https://komarev.com/ghpvc/?username=Aresiq&color=E32636&style=flat-square&label=Visitas+al+perfil)](https://github.com/Aresiq)
-[![Sitio web](https://img.shields.io/badge/Web-aresiq.qzz.io-E32636?style=flat-square&logo=google-chrome&logoColor=white)](https://aresiq.qzz.io)
+[![Sitio web](https://img.shields.io/badge/Web-aresiq.qzz.io-E32636?style=flat-square&logo=google-chrome&logoColor=white)](https://aresiq.lat)
 [![GitHub](https://img.shields.io/badge/GitHub-Aresiq-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Aresiq)
 
 </div>
@@ -18,7 +18,7 @@ Construyo experiencias únicas en Minecraft: configuración, desarrollo y optimi
 
 - 💼 Desarrollador **Full Stack** con enfoque en el **desarrollo y la programación de servidores de Minecraft**.
 - 🧩 Me gusta resolver problemas técnicos, automatizar procesos y optimizar el rendimiento de cada proyecto.
-- 🌐 Puedes conocer más sobre mí en mi web: [**aresiq.qzz.io**](https://aresiq.qzz.io)
+- 🌐 Puedes conocer más sobre mí en mi web: [**aresiq.lat**](https://aresiq.lat)
 - 🚀 **Abierto a oportunidades**: colaboraciones, proyectos freelance y ofertas laborales.
 
 ## ¿En qué puedo ayudarte?
@@ -42,10 +42,8 @@ Construyo experiencias únicas en Minecraft: configuración, desarrollo y optimi
 
 ## Proyectos destacados
 
-- 🧱 **[AqCore](https://github.com/Aresiq/AqCore)** — Núcleo y base para servidores de Minecraft.
 - 🏠 **[AqRooms](https://github.com/Aresiq/AqRooms)** — Sistema de salas para servidores de Minecraft.
-- 💎 **[iAxCrystalOptimizer](https://github.com/Aresiq/iAxCrystalOptimizer)** — *Place Crystals at the speed of light.*
-
+- 
 📂 [Ver todos mis repositorios](https://github.com/Aresiq?tab=repositories)
 
 ## Estadísticas de GitHub
@@ -63,8 +61,9 @@ Construyo experiencias únicas en Minecraft: configuración, desarrollo y optimi
 
 ¿Tienes una idea, un servidor que mejorar o una vacante en la que pueda encajar?
 
-- 🌐 Web: [aresiq.qzz.io](https://aresiq.qzz.io)
+- 🌐 Web: [aresiq.qzz.io](https://aresiq.lat)
 - 💬 GitHub: [@Aresiq](https://github.com/Aresiq)
+- 🌐 Discord: [discord.aresiq.lat](https://discord.aresiq.lat)
 
 <div align="center">
 
